@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "corrected-campaign-manifest-v2",
+  "campaignId": "corrected-full-matrix-v5-rescored-20260827",
+  "status": "released",
+  "candidateSourceRunId": "corrected-full-matrix-v1-20260826",
+  "rescoreMethod": "exact-candidate-rescore-v1",
+  "dataset": {
+    "name": "agent-mvp",
+    "version": "7",
+    "profile": "full",
+    "caseCount": 100
+  },
+  "scoringContractVersion": "hard-gates-v2",
+  "primaryMetric": "end_to_end_deterministic_contract_pass",
+  "primaryFormula": "replyOk && dbOk && apiOk && toolOk",
+  "candidateObservations": 600,
+  "candidateErrors": 0,
+  "judgeValidObservations": 592,
+  "repetitionsPerModelCase": 1,
+  "candidateRegenerationDuringRescore": false,
+  "businessClock": {
+    "now": "2029-06-11T09:00:00+02:00",
+    "timezone": "Europe/Paris"
+  },
+  "configurations": [
+    "deepinfra-qwen3-14b-standard",
+    "deepinfra-qwen3-14b-flex",
+    "deepinfra-qwen3-14b-priority",
+    "deepinfra-qwen36-27b-standard",
+    "ovh-qwen36-27b",
+    "ovh-qwen35-9b"
+  ],
+  "interpretation": {
+    "screeningOnly": true,
+    "untouchedHoldout": false,
+    "developmentCasesPreviouslyInspected": 19,
+    "stableRankingClaimAllowed": false,
+    "productionWinnerClaimAllowed": false
+  }
+}

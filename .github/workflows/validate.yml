@@ -1,0 +1,25 @@
+name: Validate published evidence
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Validate release artifacts
+        run: |
+          python scripts/validate_corrected_release.py \
+            03-evidence/releases/final-runtime-full-matrix-v1-20260828
+          python scripts/validate_corrected_release.py \
+            03-evidence/releases/corrected-full-matrix-v5-rescored-20260827
+      - name: Compile publication scripts
+        run: python -m py_compile scripts/*.py

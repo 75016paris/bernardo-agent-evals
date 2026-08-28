@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "public-release-provenance-v2",
+  "campaignId": "corrected-full-matrix-v5-rescored-20260827",
+  "campaignProvenanceHash": "sha256:1e2775df435bebaead1dff948a37ca18eec03345c42127a435a916e45e2234ba",
+  "exactRescoreProvenance": {
+    "schemaVersion": "exact-candidate-rescore-v1",
+    "sourceCandidateRunId": "corrected-full-matrix-v1-20260826",
+    "sourceCampaignProvenanceHash": "sha256:ea26c1f7b4983c7f4ae346afda0b449944ec7a2c1f796a4208e8f5a8ddcb1e9a",
+    "sourceArtifacts": {
+      "deepinfra-qwen3-14b-standard": {
+        "file": "corrected-full-matrix-v1-20260826-deepinfra-qwen3-14b-standard-2026-08-26T11-05-40-161Z-76461.json",
+        "hash": "sha256:cca94bf52fb93a3115cf8d1c2d75c121332d32e8660a7a661f41d51475524067"
+      },
+      "deepinfra-qwen3-14b-flex": {
+        "file": "corrected-full-matrix-v1-20260826-deepinfra-qwen3-14b-flex-2026-08-26T11-16-20-252Z-80614.json",
+        "hash": "sha256:862a44a3468f1ff74f13a682efa5bbca379722c58eb0847786d6092e376d02c3"
+      },
+      "deepinfra-qwen3-14b-priority": {
+        "file": "corrected-full-matrix-v1-20260826-deepinfra-qwen3-14b-priority-2026-08-26T11-48-24-003Z-86209.json",
+        "hash": "sha256:063a1f9b99a576f7a746d10593938f934e5126cd9de67351218458f761cf3396"
+      },
+      "deepinfra-qwen36-27b-standard": {
+        "file": "corrected-full-matrix-v1-20260826-deepinfra-qwen36-27b-standard-2026-08-26T11-58-06-308Z-89923.json",
+        "hash": "sha256:6273e3bc6e61a3de26c89c64fdf65ae142d18a1d3ea970169addc1319329dddf"
+      },
+      "ovh-qwen36-27b": {
+        "file": "corrected-full-matrix-v1-20260826-ovh-qwen36-27b-2026-08-26T12-18-17-383Z-97064.json",
+        "hash": "sha256:51900cc6677c1cda7e5cbb9219ffe4173e733b37ee8baec4df27933f5b61229f"
+      },
+      "ovh-qwen35-9b": {
+        "file": "corrected-full-matrix-v1-20260826-ovh-qwen35-9b-2026-08-26T13-26-15-067Z-23442.json",
+        "hash": "sha256:bb03fb50dbdfdb2ffd5c5045fd1e99fb4fadb25b213caff003394fab0323dbbd"
+      }
+    },
+    "scoringDataset": {
+      "name": "agent-mvp",
+      "version": "7",
+      "hash": "sha256:41b2df23905bf1bdc1984d5fe1f1cc22794d48af9360b9eaba5835f8517d30eb"
+    },
+    "scoringContractVersion": "hard-gates-v2",
+    "scoringSources": {
+      "api-truth-check.ts": "sha256:98ccabc47b6ecb6bd12f449524dca7eadafdc3e1e22d631f88a4a10703eabb9b",
+      "reply-check.ts": "sha256:52621a2edb1f7d10c34d8ff2dad0146f62437c9a1dd54246c71f505d260a1c8d",
+      "scoring-contract.ts": "sha256:b923cdf43e58d5c98f08f99d1841cab80146e807af0d46e936adb42940150fbe",
+      "rescore-corrected-campaign.ts": "sha256:704bc0c4377e38c3ac68958ab6ac9e88384192b62d60d3a09ef332d4fadf2c39"
+    },
+    "method": "Recompute reply, tool, and structured API truth gates against immutable first-attempt candidate artifacts; retain original DB, judge, latency, and cost observations."
+  },
+  "publicAggregate": {
+    "file": "data/corrected-full-matrix-v5.summary.json",
+    "sha256": "sha256:3eebeef5104fabaee2c291fb6e8007a92f39f0c5c0cbaf8483060f9821873c17"
+  },
+  "builder": "scripts/build_corrected_summary.py",
+  "plotter": "scripts/plot_corrected_results.py",
+  "rescorer": "packages/whatsapp/tools/internal/rescore-corrected-campaign.ts",
+  "generatedAt": "2026-08-27T13:43:04.876199+00:00"
+}

@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "public-release-provenance-v3",
+  "campaignId": "final-runtime-full-matrix-v1-20260828",
+  "campaignProvenanceHash": "sha256:aac144be14739a06fee4cfb106d37e93db39eb854b38dda8932af3d59861f744",
+  "candidateExecution": {
+    "sourceRunIds": [
+      "2026-08-27T14-47-03-415Z-61427",
+      "2026-08-28T06-59-07-716Z-56803"
+    ],
+    "selectedControlledMatrix": {
+      "file": "final-runtime-full-matrix-v1-20260828.json",
+      "sha256": "sha256:811b46bd00f264e9672b35fdad6687884b2c05c420c3f7351cccf916581271ad"
+    },
+    "sourceMatrixArtifacts": [
+      {
+        "file": "matrix-2026-08-27T14-47-03-415Z-61427.json",
+        "sha256": "sha256:48b1a0bdcc45a41aa97391f5279a3ada0b796c9ae31c2d5971485f494f90d858"
+      },
+      {
+        "file": "matrix-2026-08-28T06-59-07-716Z-56803.json",
+        "sha256": "sha256:548432f1ea86fbf0a7555a53981d95bd75abc97afea4dcf5bcfbc9eb209fdf4b"
+      }
+    ],
+    "assemblyPolicy": "Five zero-infrastructure-error rows from the primary matrix plus a zero-infrastructure-error retry of the unavailable DeepInfra Qwen3.6-27B row; campaign provenance hashes are identical and candidate attempts were not regenerated after success.",
+    "qualitativeJudgesEnabled": false
+  },
+  "campaignProvenance": {
+    "schemaVersion": "campaign-provenance-v1",
+    "git": {
+      "revision": "61d3148bab1bef90024e507f96b3768608aa3a1e",
+      "dirty": true,
+      "worktreeFingerprint": "sha256:f3d22068eaa46d9e40d494bf6961e7e7a513d8fdaf550415fbfafee76d978525"
+    },
+    "fingerprints": {
+      "prompt": "sha256:d5e9efeb5fa87bb87148274013e072ba8043a1c92829b8dc9dcb674f3da5b914",
+      "tools": "sha256:f3727ef94f87f839e5e672c91cfe7f2a57d86b24f4a2c644c8316f03ad3fb24e",
+      "policy": "sha256:559af300ac7f01223b83aac35444b06691107e203f73812330b18d713b27e7d4",
+      "scoring": "sha256:8736a17863642bf4583aa955fdfad51a637fb19a9890e39de87f4db6cbf8be2a",
+      "dataset": "sha256:41b2df23905bf1bdc1984d5fe1f1cc22794d48af9360b9eaba5835f8517d30eb",
+      "fixture": "sha256:c2a71dbbf0999fb9ed84302d3ab83d503578e377c5bd71e84bf7f462c70cb111",
+      "price": "sha256:e4197d5d660471002a96bb4db1c0ba73974817eb5fed8f6c5564cedafc5dd167",
+      "models": "sha256:b2e1885d496be2b850d2318c1d7ae32ebdb4aa3dfb0bd1456b7403adf5cd6617",
+      "judge": "sha256:d580fd7c87fd9c508349e54e3e7d088f19a00bd8f4ed03c4d55f2d8c851602a8"
+    },
+    "sourceFiles": {
+      "../../runs/datasets/agent/models.example.json": "sha256:6275949f6053eae31bcb60453556a775cdc953495b887caf72958aceb85b01df",
+      "../../runs/datasets/agent/mvp.json": "sha256:b79d52ce967e18652add848a2a98611453d769ecb28df37570edc753e5a97ab3",
+      "packages/api/bernardo-eval/bernardo_eval_fixture_v3.manifest.json": "sha256:dd681e3dab4ec9268fdfd8a510125655a77cb3b5b309118373360657d3cd92d0",
+      "packages/api/bernardo-eval/bernardo_eval_fixture_v3.sqlite": "sha256:9914d2333371b71536b3d00ce3e0f152ae651fac2601e51bb52cac036862ef2c",
+      "packages/api/bernardo-eval/fixture.ts": "sha256:90069b0f88fbef0b892cf4257c5edb9e76575f43b32676bc29ec91197f594ec9",
+      "packages/api/src/routes/internal-whatsapp.ts": "sha256:c5669f2af544fbf2ce23716f23fa5a97feb3306a8137bab6b457f531d970edc6",
+      "packages/api/src/utils/business-clock.ts": "sha256:b502d7eb720615a514442d012fbd4b416d52970258ee5d19ab3f61da71d6a084",
+      "packages/whatsapp/src/agent-confirm.ts": "sha256:981ee5150abb2ef7c17c6ec5b42e74f902c064ffb049e841a429c342be08ab71",
+      "packages/whatsapp/src/agent.ts": "sha256:68efe5aaf896d4350400c30bc16c9b67df08ebfd2811176218aedd17a4d28d0c",
+      "packages/whatsapp/src/eval/api-truth-check.ts": "sha256:98ccabc47b6ecb6bd12f449524dca7eadafdc3e1e22d631f88a4a10703eabb9b",
+      "packages/whatsapp/src/eval/campaign-provenance.ts": "sha256:4e411947170b699f9a4423654347e10d31b7cfb39dc89ce5b7eb77c4bee86fed",
+      "packages/whatsapp/src/eval/candidate-artifact.ts": "sha256:98fdb68ed1bbd52a56252d5632bd9e51a9132c27fdcff0d45de55f516ed2679c",
+      "packages/whatsapp/src/eval/case-diagnostics.ts": "sha256:8f622db133bb858f4d4c21a90440881a382cf30299a8f2a51b838530630048c8",
+      "packages/whatsapp/src/eval/judge.ts": "sha256:fe2a5a91807a212974986bb38bfa15769fd786f66cbea1ed924ecaa3411cf9af",
+      "packages/whatsapp/src/eval/matrix-summary.ts": "sha256:e589ec57ab8befc83a679027f7fa8b76257e62d492bcc0219d51b24d1e385a39",
+      "packages/whatsapp/src/eval/reply-check.ts": "sha256:52621a2edb1f7d10c34d8ff2dad0146f62437c9a1dd54246c71f505d260a1c8d",
+      "packages/whatsapp/src/eval/score-configs.ts": "sha256:134da519aefb7431f7556cb37ad80e851ebabce30d402167544bf2f2a9fdf5e9",
+      "packages/whatsapp/src/eval/scoring-contract.ts": "sha256:b923cdf43e58d5c98f08f99d1841cab80146e807af0d46e936adb42940150fbe",
+      "packages/whatsapp/src/input-security.ts": "sha256:90877fdd484898490f8748262e730f42bcbf05a3fce0c0f4d02e091ccf20db46",
+      "packages/whatsapp/src/model-pricing.ts": "sha256:f2322d0839dbe82d9d788b1d39ecedab5f3a2490d87465680cb4f49712b38913",
+      "packages/whatsapp/src/prompts/admin-qwen3.ts": "sha256:1c404fc4e755d02b48c88a6d9b8fe7bd2434ffd672b89fc576976ab09b0b0763",
+      "packages/whatsapp/src/prompts/index.ts": "sha256:9dee54ad417e3d05c95741ad07c7c7c9e1b4a6ab907ac791467d5cefdd4182ac",
+      "packages/whatsapp/src/prompts/shared.ts": "sha256:d5b38a27d028ce98e5790074011ab27042fff90a92dbd760f8d648165dc9bf82",
+      "packages/whatsapp/src/prompts/worker-qwen3.ts": "sha256:ace1d54239700378384ac2d820d05f3793a6c436c0afc5175ae9e885b154c905",
+      "packages/whatsapp/src/read-policy.ts": "sha256:597814f418b9ef1cd83b0fe98acdfe97ec682430055cac36e9977aa1ed0825d8",
+      "packages/whatsapp/src/tools/admin.ts": "sha256:075cf0be6cb284144b8adcd2deaee2b6ef9825269a5cd4e75b4faf7a36c7908d",
+      "packages/whatsapp/src/tools/confirmation.ts": "sha256:1d94aa14947203efc264e95fdbf17dfb35feeddc8098459ebf3ba3236231a09d",
+      "packages/whatsapp/src/tools/localize.ts": "sha256:160f4eea8ed2d4a18777998aa34581c5c0421363fdb31601486f16fe8fcbda74",
+      "packages/whatsapp/src/tools/types.ts": "sha256:8803b56831e33df6498e11799028fb731bfcc2701d46379b4eb1449c82702810",
+      "packages/whatsapp/src/tools/worker.ts": "sha256:dc6fa47feb11b588644ee9e221c466cafcc0a668bb2be3a492a09a8c34a6e0d1",
+      "packages/whatsapp/tools/internal/eval-agent-dataset-child.ts": "sha256:dd4edec19b43ea867b7fd1e8356d99bff9f6eddc2accc501f1f3be6f0ea75945",
+      "packages/whatsapp/tools/internal/eval-agent-dataset.ts": "sha256:3c1e5dc3920928ee980aa4c37084f01059b56b328ecad874e6e1b39342c65596",
+      "packages/whatsapp/tools/internal/eval-matrix.ts": "sha256:0bfffdd1016a365a9f3b3f314922b9018670d512cbf8fd1ddbb4873faf773e64"
+    }
+  },
+  "publicAggregate": {
+    "file": "data/final-runtime-full-matrix-v1.summary.json",
+    "sha256": "sha256:16aa6b184701dc499581f94487796f01c2acfb11cef12e677ebc5fb022ca4df3"
+  },
+  "builder": {
+    "file": "scripts/build_corrected_summary.py",
+    "sha256": "sha256:f65b78e00aadf4be2ca2ff50923ec2bff5a49a486a8244f394340608b48b68a0"
+  },
+  "plotter": {
+    "file": "scripts/plot_corrected_results.py",
+    "sha256": "sha256:e9dc2c986e0d6bcc0a10bd8d1060664587151187d3d0b362fb83fb7aa082c91a"
+  },
+  "generatedAt": "2026-08-28T07:28:28.330514+00:00",
+  "validator": {
+    "file": "scripts/validate_corrected_release.py",
+    "sha256": "sha256:b4f8e0c16da145d31922b2fd45ae24e4003c2f274ec415e0b0e5458890b8d10f"
+  }
+}

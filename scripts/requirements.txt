@@ -1,3 +1,0 @@
-# Tested chart-rendering environment; Python 3.11
-matplotlib==3.11.1
-numpy==2.4.6

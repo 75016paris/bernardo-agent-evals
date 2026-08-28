@@ -1,6 +1,6 @@
 # Sanitized case walkthroughs
 
-These three examples show how a candidate observation becomes an end-to-end contract result. They come from the released `deepinfra-qwen3-14b-priority` row in campaign `final-runtime-full-matrix-v1-20260828` and can be matched to the public aggregate by candidate hash.
+These three examples show how a candidate observation becomes an end-to-end contract result. They come from the DeepInfra Qwen3-14B priority row in the August 2026 screening and are referenced by candidate hash in [`results.json`](./results.json).
 
 All people, restaurants, schedules, and identifiers are fictional fixtures. Full system prompts, tool schemas, raw arguments, API bodies, internal identifiers, and unrelated conversation context are omitted. The complete 600 controlled candidate artifacts remain unpublished to avoid exposing full internal instructions or unnecessarily detailed operational payloads.
 
@@ -58,4 +58,4 @@ All people, restaurants, schedules, and identifiers are fictional fixtures. Full
 
 ## What these examples do and do not prove
 
-The examples demonstrate the scoring path and make representative candidate hashes externally interpretable. The release validator separately checks all 600 public case records, aggregate arithmetic, gate applicability, provenance links, and checksums. Because the other raw observations remain controlled, an external reviewer can verify aggregate consistency but cannot independently relabel every candidate response.
+The examples demonstrate the scoring path and make representative candidate hashes interpretable. The repository validator checks the published counts, suite arithmetic, 100-case contract, example references, and artifact checksums. Because the other raw observations remain controlled, an external reviewer can verify the compact evidence package but cannot independently relabel every candidate response.

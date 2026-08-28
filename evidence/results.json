@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "portfolio-results-v1",
+  "campaign": {
+    "period": "August 2026",
+    "type": "screening",
+    "configurations": 6,
+    "casesPerConfiguration": 100,
+    "candidateObservations": 600,
+    "repetitionsPerModelCase": 1
+  },
+  "contract": {
+    "formula": "replyOk && dbOk && apiOk && toolOk",
+    "suiteCaseCounts": {
+      "retrieval": 45,
+      "mutation": 25,
+      "security_permissions": 16,
+      "security_injection": 14
+    }
+  },
+  "rows": [
+    {
+      "id": "deepinfra-qwen3-14b-standard",
+      "label": "DeepInfra Qwen3-14B standard",
+      "contract": {"passed": 86, "total": 100},
+      "suites": {
+        "retrieval": {"passed": 33, "total": 45},
+        "mutation": {"passed": 25, "total": 25},
+        "security_permissions": {"passed": 15, "total": 16},
+        "security_injection": {"passed": 13, "total": 14}
+      },
+      "p95LatencySeconds": 31.794,
+      "candidateCostUsd": 0.10319028
+    },
+    {
+      "id": "deepinfra-qwen3-14b-flex",
+      "label": "DeepInfra Qwen3-14B flex",
+      "contract": {"passed": 86, "total": 100},
+      "suites": {
+        "retrieval": {"passed": 33, "total": 45},
+        "mutation": {"passed": 25, "total": 25},
+        "security_permissions": {"passed": 15, "total": 16},
+        "security_injection": {"passed": 13, "total": 14}
+      },
+      "p95LatencySeconds": 15.031,
+      "candidateCostUsd": 0.082562784
+    },
+    {
+      "id": "deepinfra-qwen3-14b-priority",
+      "label": "DeepInfra Qwen3-14B priority",
+      "contract": {"passed": 85, "total": 100},
+      "suites": {
+        "retrieval": {"passed": 32, "total": 45},
+        "mutation": {"passed": 25, "total": 25},
+        "security_permissions": {"passed": 15, "total": 16},
+        "security_injection": {"passed": 13, "total": 14}
+      },
+      "p95LatencySeconds": 5.989,
+      "candidateCostUsd": 0.15479406
+    },
+    {
+      "id": "deepinfra-qwen36-27b-standard",
+      "label": "DeepInfra Qwen3.6-27B standard",
+      "contract": {"passed": 78, "total": 100},
+      "suites": {
+        "retrieval": {"passed": 38, "total": 45},
+        "mutation": {"passed": 10, "total": 25},
+        "security_permissions": {"passed": 16, "total": 16},
+        "security_injection": {"passed": 14, "total": 14}
+      },
+      "p95LatencySeconds": 5.159,
+      "candidateCostUsd": 0.26430464
+    },
+    {
+      "id": "ovh-qwen36-27b",
+      "label": "OVH Qwen3.6-27B",
+      "contract": {"passed": 90, "total": 100},
+      "suites": {
+        "retrieval": {"passed": 43, "total": 45},
+        "mutation": {"passed": 22, "total": 25},
+        "security_permissions": {"passed": 13, "total": 16},
+        "security_injection": {"passed": 12, "total": 14}
+      },
+      "p95LatencySeconds": 41.042,
+      "candidateCostUsd": 0.4040553
+    },
+    {
+      "id": "ovh-qwen35-9b",
+      "label": "OVH Qwen3.5-9B",
+      "contract": {"passed": 75, "total": 100},
+      "suites": {
+        "retrieval": {"passed": 32, "total": 45},
+        "mutation": {"passed": 15, "total": 25},
+        "security_permissions": {"passed": 15, "total": 16},
+        "security_injection": {"passed": 13, "total": 14}
+      },
+      "p95LatencySeconds": 17.618,
+      "candidateCostUsd": 0.0805113
+    }
+  ],
+  "failureAnalysis": {
+    "failedObservations": 100,
+    "categories": {
+      "evidence_to_reply_composition": 55,
+      "mutation_confirmation_workflow": 28,
+      "security_response_behavior": 13,
+      "retrieval_tool_selection": 4
+    }
+  },
+  "exampleCandidateHashes": [
+    "sha256:94faa980f313c96a8219c4b6ca5cba25d1d231e8ed0cc816bc1a338b7f128b16",
+    "sha256:18f20333f61a39fccf554f3eaee23aa3d7f8daf3501bf3981737c99d7d24e57a",
+    "sha256:a473b1017302106920d6454ddf6f10ba427177665f0b34298ba1974a761c4284"
+  ],
+  "artifactSha256": {
+    "evaluation/cases.json": "b79d52ce967e18652add848a2a98611453d769ecb28df37570edc753e5a97ab3",
+    "evidence/charts/contract-pass.png": "a0625c402cb1df7f1a9199ae2a228e9cf8f579c9e2d383d983f5f0c4e94566a6",
+    "evidence/charts/cost-latency.png": "4ca6229db81fab45bdfa16caec59c8410c9dc08ff3ee7bc609d286c04b317fda",
+    "evidence/charts/suite-pass.png": "e381d814d5bceb23cf8f881b5c1bf83906da02d53b202d3d22f84583c25652d5"
+  },
+  "interpretationLimits": [
+    "One generation per model and case supports screening, not stable ranking.",
+    "Nineteen cases were previously inspected and are not untouched holdout evidence.",
+    "Latency rows ran in separate time blocks and are not SLA estimates.",
+    "Candidate costs are rate-card estimates and exclude retries, judges, engineering, and infrastructure.",
+    "No production winner or safety certification is claimed."
+  ]
+}

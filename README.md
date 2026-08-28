@@ -8,7 +8,7 @@ It complements [Comptoir AI Restaurant Planning](https://github.com/75016paris/c
 
 ## Executive summary
 
-**My role:** I designed and implemented the evaluation contract, deterministic controls, instrumentation, campaign, analysis, and recommendation.
+**My role:** I designed and implemented the evaluation contract, deterministic controls, OpenTelemetry/Langfuse instrumentation, campaign, analysis, and recommendation.
 
 **The question:** which hosted model configuration best balances answer quality, write integrity, security, latency, and cost for a workforce-planning agent?
 
@@ -39,6 +39,7 @@ A plausible answer is not enough. The system must prevent:
 | Runtime controls | Frozen business time, role-filtered tools, confirmation state, and model-versus-policy attribution |
 | Test environment | Isolated fictional database clones covering roles, schedules, leave, closures, and replacements |
 | Evidence pipeline | Candidate capture, source fingerprints, aggregate results, cost/latency reporting, and validation |
+| Observability | OpenTelemetry instrumentation exported to self-hosted Langfuse: agent, generation, tool, evaluator, and guardrail spans |
 | Decision support | Risk-adjusted model shortlist and prioritized remediation plan |
 
 ## Architecture
@@ -56,6 +57,16 @@ WhatsApp message
 The model handles intent, tool selection, and language. Deterministic code owns authorization, tenant isolation, confirmations, database writes, and staffing constraints.
 
 [Read the architecture and safety boundary →](./docs/architecture.md)
+
+## Observability — OpenTelemetry and Langfuse
+
+I instrumented the runtime with the OpenTelemetry NodeSDK and Langfuse v5, exporting hierarchical agent, model-generation, tool, evaluator, and guardrail observations to a self-hosted Langfuse instance. Traces carry model and campaign tags, token usage, cost, latency, tool outcomes, and evaluation scores. Export is optional, batched, and fail-open so an observability outage does not break the business request.
+
+![Sanitized Langfuse trace of a synthetic Bernardo evaluation run](./evidence/screenshots/langfuse-trace-overview.png)
+
+*Figure — A synthetic Bernardo run in self-hosted Langfuse: OpenTelemetry spans connect prompt construction, model generations, an authoritative tool call, evaluator results, latency, tokens, cost, and trace-level scores.*
+
+[Read the observability design, five-screenshot walkthrough, and privacy boundary →](./docs/observability.md)
 
 ## Evaluation approach
 
@@ -114,6 +125,7 @@ The most important conclusion was architectural: the next improvement should not
 - [Compact machine-readable results](./evidence/results.json)
 - [Full 100-case evaluation contract](./evaluation/cases.json)
 - [Synthetic fixture design](./docs/fixture-database.md)
+- [OpenTelemetry and Langfuse observability](./docs/observability.md)
 - [Quality, suite, and cost/latency charts](./evidence/charts/)
 
 Validate the compact evidence package with:

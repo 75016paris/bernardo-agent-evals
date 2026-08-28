@@ -1,7 +1,5 @@
 # Bernardo — Evaluating an AI agent for restaurant operations
 
-[![Validate published evidence](https://github.com/75016paris/bernardo-agent-evals/actions/workflows/validate.yml/badge.svg)](https://github.com/75016paris/bernardo-agent-evals/actions/workflows/validate.yml)
-
 Bernardo is a case study in designing, evaluating, and improving an AI agent that answers staff questions and prepares workforce-planning actions over WhatsApp.
 
 It complements [Comptoir AI Restaurant Planning](https://github.com/75016paris/comptoir-ai-restaurant-planning), which contains the product implementation.
